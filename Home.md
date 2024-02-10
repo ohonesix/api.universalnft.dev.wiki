@@ -1,4 +1,4 @@
-# Welcome to the UniversalNFT.dev documentation
+# UniversalNFT.dev documentation
 
 This repository contains the code that powers the automatic XRPL image NFT metadata translation platform that you can use for free at [api.universalnft.dev](https://api.universalnft.dev) or host your own.
 
@@ -7,6 +7,18 @@ This repository contains the code that powers the automatic XRPL image NFT metad
 UniversalNFT.dev is a web platform that automatically translates pretty much _any_ XRPL XLS-20 image NFT into **one consistent** response format.
 
 You no longer have to deal with _hundreds_ of different image NFT metadata schemas living on and off chain.
+
+Instead, metadata always comes back from api.universalnft.dev like this
+
+```
+{
+  "nfTokenID": "000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527",
+  "ownerAccount": "rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb",
+  "imageUrl": "https://cloudflare-ipfs.com/ipfs/bafybeiewsupnlepoyqp7rgghjhkkfubdv45pli26phogyeisu5t3siav44/1670271940652.png",
+  "imageThumbnailCacheUrl": "https://api.universalnft.dev/v1.0/Image?file=000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527.png",
+  "timestamp": "2024-02-10T17:08:04.6653210Z"
+}
+```
 
 UniversalNFT.dev connects directly to the XRPL and loads the NFT data from the blockchain (where available), then it follows any hop to off-chain (usually IPFS) metadata and parses the metadata to find the NFT image url (IFPS or anything else).
 
@@ -17,6 +29,7 @@ Go to [api.universalnft.dev](https://api.universalnft.dev) and search for any XR
 For example to load this NFT https://xpmarket.com/nfts/item/000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527 we can search for it using
 
 NFTokenID: 000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527
+
 Owner Wallet: rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb
 
 ## Integration
