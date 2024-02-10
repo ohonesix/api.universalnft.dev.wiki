@@ -20,7 +20,7 @@ Instead, metadata always comes back from api.universalnft.dev like this
 }
 ```
 
-UniversalNFT.dev connects directly to the XRPL and loads the NFT data from the blockchain (where available), then it follows any hop to off-chain (usually IPFS) metadata and parses the metadata to find the NFT image url (IFPS or anything else).
+UniversalNFT.dev connects directly to the XRPL and loads the NFT data from the blockchain (where available), then it follows any hop to off-chain (usually IPFS) metadata and parses _that_ metadata file to find the actual NFT image URL (IFPS or anything else).
 
 ## Try it
 
