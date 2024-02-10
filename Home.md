@@ -36,7 +36,7 @@ Owner Wallet: rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb
 
 You can use OpenAPI (Swagger) and Swagger Codegen to create a client in pretty much any programming language. See https://swagger.io/tools/swagger-codegen/ for details as there is already a lot of documentation available on how to do this.
 
-You can also integrate yourself using the REST API endpoints as shown in Swagger.
+You can also integrate manually using the REST API endpoints as shown in Swagger.
 
 ## Limitations
 
