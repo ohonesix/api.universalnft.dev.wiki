@@ -32,11 +32,19 @@ NFTokenID: 000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527
 
 Owner Wallet: rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb
 
+Or, simply click the prepopulated link https://api.universalnft.dev/v1.0/NFT?NFTokenID=000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527&OwnerWalletAddress=rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb
+
+You should now receive the link to this image directly, as well as a resized thumbnail.
+
 ## Integration
 
 You can use OpenAPI (Swagger) and Swagger Codegen to create a client in pretty much any programming language. See https://swagger.io/tools/swagger-codegen/ for details as there is already a lot of documentation available on how to do this.
 
 You can also integrate manually using the REST API endpoints as shown in Swagger.
+
+## Report a missing format
+
+Please create a Github issue, or DM https://twitter.com/ohonesix with an example NFT and details.
 
 ## Limitations
 
