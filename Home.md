@@ -26,13 +26,13 @@ UniversalNFT.dev connects directly to the XRPL and loads the NFT data from the b
 
 ## Try it
 
-Go to [api.universalnft.dev](https://api.universalnft.dev) and search for any XRPL NFT by NFTokenID and its owning public Wallet Address.
+Let's load the metadata for [this image NFT below](https://xpmarket.com/nfts/item/000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527)
 
 ![Example NFT](https://cloudflare-ipfs.com/ipfs/bafybeiewsupnlepoyqp7rgghjhkkfubdv45pli26phogyeisu5t3siav44/1670271940652.png)
 
 For example to load the image for [this image NFT above](https://xpmarket.com/nfts/item/000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527)
 
-We can search for it clicking "Try it out" 
+Go to [api.universalnft.dev](https://api.universalnft.dev) and perform the search by clicking "Try it out" 
 
 <img width="1520" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/33fae945-385d-4bb4-b07f-e258f0f6e20e">
 
