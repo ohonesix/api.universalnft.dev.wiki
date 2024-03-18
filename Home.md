@@ -51,6 +51,8 @@ You can use OpenAPI (Swagger) and Swagger Codegen to create a client in pretty m
 
 You can also integrate manually using the REST API endpoints as shown in Swagger.
 
+Our hosted OpenAPI spec can be found at https://api.universalnft.dev/swagger/v1/swagger.json
+
 
 ## Report a missing NFT metadata format
 
