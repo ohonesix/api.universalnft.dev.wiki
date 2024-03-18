@@ -28,11 +28,23 @@ UniversalNFT.dev connects directly to the XRPL and loads the NFT data from the b
 
 Go to [api.universalnft.dev](https://api.universalnft.dev) and search for any XRPL NFT by NFTokenID and its owning public Wallet Address.
 
-For example to load the image for [this NFT](https://xpmarket.com/nfts/item/000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527), we can search for it clicking "Try it out" and then "Execute" without, as the details to search for it is populated as a default example on the web Swagger.
+![Example NFT](https://cloudflare-ipfs.com/ipfs/bafybeiewsupnlepoyqp7rgghjhkkfubdv45pli26phogyeisu5t3siav44/1670271940652.png)
+
+For example to load the image for [this image NFT above](https://xpmarket.com/nfts/item/000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527)
+
+We can search for it clicking "Try it out" 
+
+<img width="1520" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/33fae945-385d-4bb4-b07f-e258f0f6e20e">
+
+and then "Execute" without, as the details to search for it is populated as a default example on the web Swagger.
+
+<img width="1520" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/3d415668-1622-44da-8d82-31e7c71b78a3">
 
 Or, simply click the a prepopulated link such as https://api.universalnft.dev/v1.0/NFT?NFTokenID=000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527&OwnerWalletAddress=rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb
 
 You should now receive the converted link to this image directly, as well as a resized thumbnail.
+
+<img width="1536" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/70e53c68-1a5b-481c-b9ff-396ccdf49e74">
 
 
 ## Integration
@@ -60,9 +72,12 @@ For maximum performance you should host your own Rippled node as well as your ow
 
 ## What about XLS-24d?
 
-We would love for the XRPL to have a strict and well defined metadata format for all NFTs. This is the sole reason we created the project. However, since XLS-24d has not been accepted and been declared as the "right way" to do XRPL NFTs, we need something to tide us over. Also with any new standard, existing issued tokens will have to be reminted which many people are weary of. Universalnft.dev removes the need for remints, and gets us closer to one format to rule them all.
+We would love for the XRPL to have a strict and well defined metadata format for all NFTs. We believe it would massively help with adoption of XRPL NFTs as it makes development much easier. This is the sole reason we created the project. However, since XLS-24d has not been accepted and been declared as the "right way" to do XRPL NFTs, we need something to tide us over. Also with any new standard, existing issued tokens will have to be reminted which many people are weary of. Universalnft.dev removes the need for remints, and gets us closer to one format to rule them all.
 
 To help support the case for XLS-24d, you can request our converted output in the `art.v0` format by using the `/v1.0/NFT/art.v0` endpoint, and you will receive back a response like this
+
+<img width="1536" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/07f7e9ee-056e-470a-afb0-c51acff2fb3f">
+
 
 ```
 {
