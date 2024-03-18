@@ -15,7 +15,7 @@ For this example we're using Debian, but almost any modern distro / OS should wo
 1. Make sure you have Docker installed and working (we won't cover this, many tutorials available online)
 2. Create a new directory for your project and its `.env` file somewhere on your server
 3. Look at [the default values](https://github.com/ohonesix/api.universalnft.dev/blob/main/UniversalNFT.dev.API/appsettings.json) and determine what needs to change for your environment
-4. Create a `.env` file with your changes, for example to configure a custom Rippled server and API Server External Domain
+4. Create a `.env` file with your changes, for example to configure a custom Rippled server and API Server External Domain you would have `sudo nano .env`
 
 ```
 XRPLSettings__XRPLServerAddress=http://rippled.example.com:4006/
