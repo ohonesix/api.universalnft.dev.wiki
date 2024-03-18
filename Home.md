@@ -34,7 +34,7 @@ Go to [api.universalnft.dev](https://api.universalnft.dev) and perform the searc
 
 <img width="1520" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/33fae945-385d-4bb4-b07f-e258f0f6e20e">
 
-and then "Execute" without, as the details to search for it is populated as a default example on the web Swagger.
+and then "Execute" without filling in any details, as this NFT is the default example on the web Swagger.
 
 <img width="1520" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/3d415668-1622-44da-8d82-31e7c71b78a3">
 
@@ -42,7 +42,7 @@ Or, simply click the a prepopulated link such as https://api.universalnft.dev/v1
 
 You should now receive the converted link to this image directly, as well as a resized thumbnail.
 
-<img width="1536" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/70e53c68-1a5b-481c-b9ff-396ccdf49e74">
+<img width="1488" alt="image" src="https://github.com/ohonesix/api.universalnft.dev/assets/17687841/15847b71-e2e5-4aed-87db-3107ded95bbf">
 
 
 ## Integration
