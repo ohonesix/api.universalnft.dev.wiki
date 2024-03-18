@@ -61,7 +61,7 @@ Please create a Github issue, or DM https://twitter.com/ohonesix with an example
 
 ## Limitations
 
-The free infrastructure provided at [api.universalnft.dev](https://api.universalnft.dev) is meant for development and testing use only. If you want to use it in production it is highly recommended that you host your own by following the setup instructions below as you will have much better performance.
+The free infrastructure provided at [api.universalnft.dev](https://api.universalnft.dev) is meant for development and testing use only. If you want to use it in production it is highly recommended that you [host your own](https://github.com/ohonesix/api.universalnft.dev/wiki/Self-Hosting) by following the setup instructions as you will have much better performance.
 
 The free hosted version has rate limits applied to incoming requests, as well as rate limits applied to outgoing XRPL cluster requests as to not overload the free XRPL cluster.
 
