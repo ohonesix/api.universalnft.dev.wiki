@@ -2,13 +2,14 @@
 
 This repository contains the code that powers the automatic XRPL image NFT metadata translation platform that you can use for free at [api.universalnft.dev](https://api.universalnft.dev) or host your own.
 
+
 ## What is it?
 
 UniversalNFT.dev is a web platform that automatically translates pretty much _any_ XRPL XLS-20 image NFT into **one consistent** response format.
 
-You no longer have to deal with _hundreds_ of different image NFT metadata schemas living on and off chain.
+You no longer have to deal with _hundreds_ of different image NFT metadata schemas living on and off of the blochain.
 
-Instead, metadata always comes back from api.universalnft.dev like this
+Instead, metadata always comes back from api.universalnft.dev **exactly** like this
 
 ```
 {
@@ -20,21 +21,21 @@ Instead, metadata always comes back from api.universalnft.dev like this
 }
 ```
 
-UniversalNFT.dev connects directly to the XRPL and loads the NFT data from the blockchain, then it follows any needed hop to off-chain (usually IPFS) metadata and parses _that_ metadata file to find the actual NFT image URL (IFPS or anything else).
+UniversalNFT.dev connects directly to the XRPL and loads the NFT data from the blockchain, then it follows any needed hops to off-chain (usually IPFS) metadata and parses _that_ metadata file to find the actual NFT image URL (IFPS or anything else). You say "just give me the image url", we do that.
+
 
 ## Try it
 
 Go to [api.universalnft.dev](https://api.universalnft.dev) and search for any XRPL NFT by NFTokenID and its owning public Wallet Address.
 
-For example to load this NFT https://xpmarket.com/nfts/item/000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527 we can search for it using
+For example to load the image for [this NFT](https://xpmarket.com/nfts/item/000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527)  
 
-NFTokenID: 000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527
+We can search for it clicking "Try it out" and then "Execute" without, as the details to search for it is populated as a default example on the web Swagger.
 
-Owner Wallet: rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb
+Or, simply click the a prepopulated link such as https://api.universalnft.dev/v1.0/NFT?NFTokenID=000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527&OwnerWalletAddress=rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb
 
-Or, simply click the prepopulated link https://api.universalnft.dev/v1.0/NFT?NFTokenID=000803E8CEC1EB1B331D8A55E39D451DE8E13F59CF5509D5FA17E45000000527&OwnerWalletAddress=rPpMSFxzjqJ6AGgEZ8kgbQeeo6UJvUkVmb
+You should now receive the converted link to this image directly, as well as a resized thumbnail.
 
-You should now receive the link to this image directly, as well as a resized thumbnail.
 
 ## Integration
 
@@ -42,9 +43,11 @@ You can use OpenAPI (Swagger) and Swagger Codegen to create a client in pretty m
 
 You can also integrate manually using the REST API endpoints as shown in Swagger.
 
-## Report a missing format
+
+## Report a missing NFT metadata format
 
 Please create a Github issue, or DM https://twitter.com/ohonesix with an example NFT and details.
+
 
 ## Limitations
 
@@ -54,8 +57,4 @@ The free hosted version has rate limits applied to incoming requests, as well as
 
 The free hosted version also has storage limits applied to the thumbnail image cache, so thumbnails will eventually be deleted automatically even if your application uses them. To recreate thumbnails you will have to call the /NFT endpoint again.
 
-For maximum performance you should host your own Ripple node as well as your own UniversalNFT.dev server, then there are no limits!
-
-## Host your own / Setup
-
-Coming soon :)
+For maximum performance you should host your own Rippled node as well as your own UniversalNFT.dev server, then there are no limits!
